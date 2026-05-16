@@ -2,7 +2,7 @@
 
 ## Landing Page Design
 
-**Live Figma Link:** [View Design](PASTE_YOUR_FIGMA_LINK_HERE)
+**Live Figma Link:**    Live Figma Link: [View Design](https://www.figma.com/site/C7TWHFJ5p5KOvoAJupxJrg/Syntecxhub_LandingPage?node-id=0-1&p=f&t=f8ARsW9VwJZ7fSOj-0)
 
 ### About This Project
 This is a responsive landing page designed in Figma Sites as part of the Syntecxhub Internship program.
@@ -20,4 +20,4 @@ This is a responsive landing page designed in Figma Sites as part of the Syntecx
 - Figma Sites
 
 ### Author
-Your Name
+Siddhi Borade
